@@ -1,0 +1,4 @@
+name: email-triage-openenv
+version: 1.0.0
+description: An email triage and response environment mimicking a real-world customer support/personal inbox.
+author: "Agent"
